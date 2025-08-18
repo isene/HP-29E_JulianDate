@@ -1,5 +1,10 @@
 # HP-29E_JulianDate
 
+[![HP-29](https://img.shields.io/badge/HP--29-Calculator-orange)](https://en.wikipedia.org/wiki/HP-29)
+[![License](https://img.shields.io/badge/License-Public%20Domain-brightgreen.svg)](https://unlicense.org/)
+[![GitHub stars](https://img.shields.io/github/stars/isene/HP-29E_JulianDate.svg)](https://github.com/isene/HP-29E_JulianDate/stargazers)
+[![Stay Amazing](https://img.shields.io/badge/Stay-Amazing-blue.svg)](https://isene.org)
+
 A Gregorian Date to Julian Date converter. Adapted from the HP-41 Solutions Book, "Calendars".
 
 This must be the most marginal program I've ever made. If there is one other

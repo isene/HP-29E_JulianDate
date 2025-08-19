@@ -1,6 +1,7 @@
 # HP-29E_JulianDate
 
 <img src="img/hp29_juliandate_logo.svg" align="left" width="150" height="150">
+<br clear="left"/>
 
 [![HP-29](https://img.shields.io/badge/HP--29-Calculator-orange)](https://en.wikipedia.org/wiki/HP-29)
 [![License](https://img.shields.io/badge/License-Public%20Domain-brightgreen.svg)](https://unlicense.org/)
